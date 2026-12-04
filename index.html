@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CITYPULSE — International City Events &amp; Culture Discovery</title>
+  <meta name="description" content="CITYPULSE is an editorial city events and culture discovery platform showcasing curated concerts, contemporary exhibitions, late-night cinema, culinary residencies, and design talks.">
+  <meta name="theme-color" content="#090b10">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CITYPULSE — International City Events &amp; Culture Discovery">
+  <meta property="og:description" content="Discover curated after-dark concerts, contemporary art exhibitions, culinary residencies, and architectural talks across global cities.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1643335622021-6fe038ccf08b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80">
+  <meta property="og:site_name" content="CITYPULSE">
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CITYPULSE — International City Events &amp; Culture Discovery">
+  <meta name="twitter:description" content="Editorial discovery for curated concerts, exhibitions, cinema, culinary tables, and urban culture.">
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Demonstration Notice Bar -->
+  <div class="demo-banner" role="note" aria-label="Demonstration platform notice">
+    <div class="container demo-banner-inner">
+      <span class="demo-pill">Demo Edition</span>
+      <p class="demo-banner-text">
+        CITYPULSE is a curated static showcase. Listings below are illustrative demonstration events, not live ticketed schedules.
+      </p>
+    </div>
+  </div>
+
+  <!-- Site Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="CITYPULSE Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-wordmark">CITYPULSE</span>
+        <span class="brand-edition">GLOBAL</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#featured" class="nav-link">Featured</a></li>
+          <li><a href="#discover" class="nav-link">Discover</a></li>
+          <li><a href="#trending" class="nav-link">Trending</a></li>
+          <li><a href="#culture" class="nav-link">Culture</a></li>
+          <li><a href="#dispatch" class="nav-link">Concierge</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-saved-drawer"
+          id="open-saved-btn"
+          aria-haspopup="dialog"
+          aria-controls="saved-drawer"
+          aria-expanded="false"
+        >
+          <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+          <span class="btn-saved-label">Saved</span>
+          <span class="saved-count-badge" id="saved-count-badge">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+        >
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+          <span class="menu-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#featured" class="mobile-nav-link">Featured Curations</a></li>
+          <li><a href="#discover" class="mobile-nav-link">Discover Events</a></li>
+          <li><a href="#trending" class="mobile-nav-link">Trending Now</a></li>
+          <li><a href="#culture" class="mobile-nav-link">City Culture Editorial</a></li>
+          <li><a href="#dispatch" class="mobile-nav-link">Newsletter &amp; Concierge</a></li>
+          <li><a href="#footer" class="mobile-nav-link">Contact &amp; Info</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1643335622021-6fe038ccf08b?auto=format&amp;fit=crop&amp;w=1400&amp;q=80"
+          srcset="https://images.unsplash.com/photo-1643335622021-6fe038ccf08b?auto=format&amp;fit=crop&amp;w=800&amp;q=80 800w,
+                  https://images.unsplash.com/photo-1643335622021-6fe038ccf08b?auto=format&amp;fit=crop&amp;w=1400&amp;q=80 1400w,
+                  https://images.unsplash.com/photo-1643335622021-6fe038ccf08b?auto=format&amp;fit=crop&amp;w=2000&amp;q=80 2000w"
+          sizes="100vw"
+          alt="Concert audience silhouetted against warm stage lights during a night festival performance"
+          width="1400"
+          height="933"
+          loading="eager"
+          fetchpriority="high"
+          decoding="sync"
+          class="hero-img"
+        >
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            ISSUE 04 &middot; WINTER / SPRING 2026&ndash;2027 &middot; DEMO CURATION
+          </p>
+          <h1 class="hero-title" id="hero-title">
+            Where Cities <em>Pulse</em> After Dark.
+          </h1>
+          <p class="hero-lead">
+            An editorial radar for live sound, late-night galleries, open-fire dining tables, and architectural gatherings across fourteen global cultural districts.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#discover" class="btn btn-primary">Explore 14 Events</a>
+            <a href="#culture" class="btn btn-ghost">Read Culture Dispatch</a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Platform highlights">
+            <div class="metric-item">
+              <dt>Sample Cities</dt>
+              <dd>14 Hubs</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Disciplines</dt>
+              <dd>6 Categories</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Edition Status</dt>
+              <dd>Static Demo</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-spotlight" aria-label="Editor's seasonal spotlight">
+          <div class="spotlight-label">
+            <span class="pulse-indicator" aria-hidden="true"></span>
+            SEASON HEADLINER &middot; SAMPLE
+          </div>
+          <h2 class="spotlight-title">Brutalist Light: Spatial Architecture</h2>
+          <p class="spotlight-meta">Dec 18, 2026 &middot; Tate Bankside Vaults, London</p>
+          <p class="spotlight-excerpt">
+            Site-specific laser geometry and acoustic resonance inside brutalist concrete chambers.
+          </p>
+          <button type="button" class="btn btn-outline-accent spotlight-btn" data-open-event="evt-02">
+            Inspect Programme
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Upcoming Events -->
+    <section class="section featured-section" id="featured" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">01 &middot; CURATED HIGHLIGHTS</p>
+            <h2 class="section-title" id="featured-heading">Featured Upcoming Events</h2>
+          </div>
+          <p class="section-subtitle">
+            Three flagship demonstration programmes selected by our editorial desk for scale, acoustics, and spatial ambition.
+          </p>
+        </div>
+
+        <div class="featured-grid" id="featured-grid">
+          <!-- Dynamically populated via script.js using safe DOM methods -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Event Discovery Section -->
+    <section class="section discovery-section" id="discover" aria-labelledby="discover-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">02 &middot; PROGRAMME INDEX</p>
+            <h2 class="section-title" id="discover-heading">Discover City Events</h2>
+          </div>
+          <p class="section-subtitle">
+            Filter the demonstration calendar by discipline, search by city or venue, and save favourites locally in your browser.
+          </p>
+        </div>
+
+        <!-- Discovery Controls -->
+        <div class="controls-panel reveal" role="region" aria-label="Event search, category filters, and sorting">
+          <div class="controls-top-row">
+            <div class="search-field-wrap">
+              <label for="event-search" class="visually-hidden">Search events by title, city, venue, or keyword</label>
+              <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input
+                type="search"
+                id="event-search"
+                class="search-input"
+                placeholder="Search Lagos, jazz, cinema, ceramics, rooftop..."
+                autocomplete="off"
+              >
+              <button
+                type="button"
+                id="clear-search-btn"
+                class="clear-search-btn"
+                aria-label="Clear search query"
+                hidden
+              >
+                &times;
+              </button>
+            </div>
+
+            <div class="sort-and-saved-wrap">
+              <div class="sort-select-wrap">
+                <label for="event-sort" class="sort-label">Sort by</label>
+                <select id="event-sort" class="sort-select">
+                  <option value="date">Date (Soonest)</option>
+                  <option value="popularity">Popularity (Trending)</option>
+                  <option value="title">Title (A &ndash; Z)</option>
+                </select>
+              </div>
+
+              <button
+                type="button"
+                id="toggle-saved-filter"
+                class="filter-saved-toggle"
+                aria-pressed="false"
+              >
+                <svg class="icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                <span>Saved Only</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="category-bar" role="group" aria-label="Filter events by category" id="category-filters">
+            <!-- Category filter buttons rendered dynamically from state/data -->
+          </div>
+
+          <div class="results-meta-bar">
+            <p class="results-count" id="results-count" aria-live="polite">
+              Showing 14 of 14 sample events
+            </p>
+            <button type="button" class="reset-filters-link" id="quick-reset-btn" hidden>
+              Reset all filters
+            </button>
+          </div>
+        </div>
+
+        <!-- Event Grid -->
+        <div class="events-grid" id="events-grid">
+          <!-- 14 event cards rendered dynamically via script.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+              <path d="M8 11h6"></path>
+            </svg>
+          </div>
+          <h3 class="empty-state-title" id="empty-state-title">No matching events found</h3>
+          <p class="empty-state-text" id="empty-state-text">
+            Try clearing your search terms or switching back to all cultural categories.
+          </p>
+          <button type="button" class="btn btn-primary" id="empty-reset-btn">
+            Show All Sample Events
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trending Events Section -->
+    <section class="section trending-section" id="trending" aria-labelledby="trending-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">03 &middot; MOST BOOKMARKED</p>
+            <h2 class="section-title" id="trending-heading">Trending Across the Radar</h2>
+          </div>
+          <p class="section-subtitle">
+            Ranked by reader interest across our demonstration edition. Select any entry to inspect the full programme or enquire on WhatsApp.
+          </p>
+        </div>
+
+        <ol class="trending-grid" id="trending-grid">
+          <!-- Top 4 trending events rendered dynamically via script.js -->
+        </ol>
+      </div>
+    </section>
+
+    <!-- City Culture Editorial Section -->
+    <section class="section culture-section" id="culture" aria-labelledby="culture-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="section-kicker">04 &middot; CITY CULTURE EDITORIAL</p>
+            <h2 class="section-title" id="culture-heading">Field Notes &amp; Cultural Dispatches</h2>
+          </div>
+          <p class="section-subtitle">
+            Long-form essays exploring how sound, independent architecture, and late-night hospitality shape modern cities.
+          </p>
+        </div>
+
+        <div class="editorial-layout">
+          <article class="editorial-lead reveal">
+            <div class="editorial-lead-media">
+              <img
+                src="https://images.unsplash.com/photo-1769117620390-b73d3eecc09c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+                srcset="https://images.unsplash.com/photo-1769117620390-b73d3eecc09c?auto=format&amp;fit=crop&amp;w=600&amp;q=80 600w,
+                        https://images.unsplash.com/photo-1769117620390-b73d3eecc09c?auto=format&amp;fit=crop&amp;w=1000&amp;q=80 1000w"
+                sizes="(max-width: 900px) 100vw, 55vw"
+                alt="Two visitors standing quietly in a contemporary gallery observing large-scale abstract paintings"
+                width="1000"
+                height="667"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="editorial-lead-body">
+              <p class="editorial-tag">ESSAY &middot; 6 MIN READ &middot; DEMONSTRATION PIECE</p>
+              <h3 class="editorial-lead-title">
+                The New Civic Living Room: Why Warehouses Became Our Cathedrals of Sound
+              </h3>
+              <p class="editorial-lead-excerpt">
+                From converted power stations in Berlin to courtyard listening rooms in Lagos and Seoul, independent promoters are turning post-industrial architecture into intimate cultural commons.
+              </p>
+              <blockquote class="editorial-quote">
+                &ldquo;Great city culture rarely begins inside polished institutions; it starts where acoustics, curiosity, and community collide after 9 p.m.&rdquo;
+              </blockquote>
+              <a href="#discover" class="editorial-link">
+                Browse Sound &amp; Architecture Events
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <div class="editorial-dispatches">
+            <article class="dispatch-card reveal">
+              <div class="dispatch-media">
+                <img
+                  src="https://images.unsplash.com/photo-1621873493371-9aea49f66b9b?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                  alt="Warm amber and crimson stage spotlights cutting through theatrical haze"
+                  width="700"
+                  height="467"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="dispatch-body">
+                <p class="dispatch-meta">LAGOS &amp; LONDON &middot; STAGE</p>
+                <h3 class="dispatch-title">Lighting as Choreography in Independent Theatre</h3>
+                <p class="dispatch-text">How micro-venues are replacing heavy stage sets with atmospheric haze, warm tungsten, and spatial audio.</p>
+              </div>
+            </article>
+
+            <article class="dispatch-card reveal">
+              <div class="dispatch-media">
+                <img
+                  src="https://images.unsplash.com/photo-1747499967281-c0c5eec9933c?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                  alt="Illuminated urban skyline skyscrapers glowing against a deep midnight sky"
+                  width="700"
+                  height="467"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="dispatch-body">
+                <p class="dispatch-meta">TOKYO &amp; SEOUL &middot; NIGHTLIFE</p>
+                <h3 class="dispatch-title">Listening Bars &amp; High-Altitude Nocturnes</h3>
+                <p class="dispatch-text">Inside the return of vinyl-first acoustic rooms where conversation drops below the horn section.</p>
+              </div>
+            </article>
+
+            <article class="dispatch-card reveal">
+              <div class="dispatch-media">
+                <img
+                  src="https://images.unsplash.com/photo-1510828561531-05a3388f6d3d?auto=format&amp;fit=crop&amp;w=700&amp;q=80"
+                  alt="Three handcrafted earthy ceramic vases arranged on a studio table"
+                  width="700"
+                  height="467"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="dispatch-body">
+                <p class="dispatch-meta">KYOTO &amp; MEXICO CITY &middot; CRAFT</p>
+                <h3 class="dispatch-title">Tactile Evenings: Ceramics, Fire &amp; Slow Tables</h3>
+                <p class="dispatch-text">Why creative workshops and small-batch culinary pop-ups are outselling mega-festivals this season.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter & Cultural Concierge Enquiry Demonstration Section -->
+    <section class="section dispatch-section" id="dispatch" aria-labelledby="dispatch-heading">
+      <div class="container">
+        <div class="dispatch-panel reveal">
+          <div class="dispatch-info">
+            <p class="section-kicker">05 &middot; WEEKLY DISPATCH &amp; CONCIERGE DEMO</p>
+            <h2 class="section-title" id="dispatch-heading">Stay on the Cultural Pulse</h2>
+            <p class="dispatch-desc">
+              Request our sample weekly cultural briefing or send an event concierge enquiry. This form demonstrates accessible client-side validation and safe DOM handling without storing personal data.
+            </p>
+
+            <ul class="dispatch-highlights">
+              <li>Zero spam &mdash; static demonstration preview only.</li>
+              <li>Personal enquiry details are never saved to localStorage.</li>
+              <li>Client-side validation enhances UX and pairs with server validation in production.</li>
+            </ul>
+
+            <div class="whatsapp-direct-box">
+              <p class="whatsapp-box-title">Prefer direct concierge chat?</p>
+              <a
+                href="https://wa.me/2348129625368?text=Hello%20CITYPULSE%20Concierge%2C%20I%20would%20like%20to%20enquire%20about%20upcoming%20curated%20city%20events."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp"
+              >
+                <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Enquire via WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <form class="enquiry-form" id="enquiry-form" novalidate aria-describedby="form-security-note">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="enquiry-name" class="form-label">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="enquiry-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="e.g. Amara Okafor"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                  aria-describedby="enquiry-name-error"
+                >
+                <p class="field-error" id="enquiry-name-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-group">
+                <label for="enquiry-email" class="form-label">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="enquiry-email"
+                  name="email"
+                  class="form-control"
+                  placeholder="you@domain.com"
+                  required
+                  autocomplete="email"
+                  aria-describedby="enquiry-email-error"
+                >
+                <p class="field-error" id="enquiry-email-error" role="alert" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="enquiry-interest" class="form-label">Cultural Interest <span class="required-mark" aria-hidden="true">*</span></label>
+              <select
+                id="enquiry-interest"
+                name="interest"
+                class="form-control"
+                required
+                aria-describedby="enquiry-interest-error"
+              >
+                <option value="">Select a focus...</option>
+                <option value="Weekly Editorial Dispatch">Weekly Editorial Dispatch (All Categories)</option>
+                <option value="Music &amp; Nightlife">Music &amp; Nightlife Curations</option>
+                <option value="Arts, Design &amp; Architecture">Arts, Design &amp; Architecture</option>
+                <option value="Film, Stage &amp; Culinary">Film, Stage &amp; Culinary Tables</option>
+                <option value="Private Group Enquiry">Private Group / Press Enquiry</option>
+              </select>
+              <p class="field-error" id="enquiry-interest-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form-group">
+              <label for="enquiry-message" class="form-label">Notes or City Request <span class="required-mark" aria-hidden="true">*</span></label>
+              <textarea
+                id="enquiry-message"
+                name="message"
+                rows="3"
+                class="form-control"
+                placeholder="Tell us which city or sample event you are exploring..."
+                required
+                minlength="10"
+                maxlength="400"
+                aria-describedby="enquiry-message-error"
+              ></textarea>
+              <p class="field-error" id="enquiry-message-error" role="alert" hidden></p>
+            </div>
+
+            <div class="form-checkbox-group">
+              <input
+                type="checkbox"
+                id="enquiry-consent"
+                name="consent"
+                class="form-checkbox"
+                required
+                aria-describedby="enquiry-consent-error"
+              >
+              <label for="enquiry-consent" class="checkbox-label">
+                I understand this is a static demonstration form and no personal data is transmitted or stored. <span class="required-mark" aria-hidden="true">*</span>
+              </label>
+            </div>
+            <p class="field-error" id="enquiry-consent-error" role="alert" hidden></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-submit" id="enquiry-submit-btn">
+                Submit Demonstration Enquiry
+              </button>
+              <p class="form-security-note" id="form-security-note">
+                Protected against duplicate clicks &amp; unsafe HTML injection. Backend validation is required in production.
+              </p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#top" class="brand footer-brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-wordmark">CITYPULSE</span>
+        </a>
+        <p class="footer-tagline">
+          International city events &amp; culture discovery showcase. Designed with an editorial lens for mobile-first performance, accessibility, and clean static deployment.
+        </p>
+        <p class="footer-demo-note">
+          Demonstration Project &mdash; Fictional sample events only.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#featured">Featured Events</a></li>
+          <li><a href="#discover">Discover All (14)</a></li>
+          <li><a href="#trending">Trending Radar</a></li>
+          <li><a href="#culture">Culture Editorial</a></li>
+          <li><a href="#dispatch">Newsletter &amp; Enquiry</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Disciplines</h3>
+        <ul class="footer-links" id="footer-category-links">
+          <li><a href="#discover" data-footer-category="Music">Music</a></li>
+          <li><a href="#discover" data-footer-category="Arts &amp; Design">Arts &amp; Design</a></li>
+          <li><a href="#discover" data-footer-category="Film &amp; Stage">Film &amp; Stage</a></li>
+          <li><a href="#discover" data-footer-category="Culinary">Culinary</a></li>
+          <li><a href="#discover" data-footer-category="Nightlife">Nightlife</a></li>
+          <li><a href="#discover" data-footer-category="Talks">Talks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Concierge &amp; Contact</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <span class="contact-label">WhatsApp Desk</span>
+            <a
+              href="https://wa.me/2348129625368?text=Hello%20CITYPULSE%2C%20I%20have%20an%20enquiry%20from%20the%20platform."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              +234 812 962 5368
+            </a>
+          </li>
+          <li>
+            <span class="contact-label">Editorial Demo</span>
+            <a href="#dispatch">concierge@citypulse.demo</a>
+          </li>
+          <li>
+            <span class="contact-label">Saved Events</span>
+            <button type="button" class="footer-saved-trigger" id="footer-open-saved">
+              View Saved List
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> CITYPULSE Demonstration Platform. Static HTML, CSS &amp; Vanilla JS.</p>
+      <p>Photography via Unsplash (Free License). Built for GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <!-- Event Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="event-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" role="document">
+      <button
+        type="button"
+        class="modal-close-btn"
+        id="modal-close-btn"
+        aria-label="Close event details"
+      >
+        <span aria-hidden="true">&times;</span>
+      </button>
+
+      <div class="modal-media-wrap">
+        <img id="modal-image" src="" alt="" width="1000" height="625" class="modal-img">
+        <span class="modal-demo-badge">Demonstration Event</span>
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-meta-top">
+          <span class="modal-category" id="modal-category"></span>
+          <span class="modal-popularity" id="modal-popularity"></span>
+        </div>
+
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-subtitle" id="modal-subtitle"></p>
+
+        <dl class="modal-details-grid">
+          <div class="modal-detail-item">
+            <dt>Date &amp; Time</dt>
+            <dd id="modal-datetime"></dd>
+          </div>
+          <div class="modal-detail-item">
+            <dt>City &amp; Venue</dt>
+            <dd id="modal-location"></dd>
+          </div>
+          <div class="modal-detail-item">
+            <dt>Curator / Lineup</dt>
+            <dd id="modal-curator"></dd>
+          </div>
+          <div class="modal-detail-item">
+            <dt>Sample Pass</dt>
+            <dd id="modal-price"></dd>
+          </div>
+        </dl>
+
+        <p class="modal-description" id="modal-description"></p>
+
+        <div class="modal-tags" id="modal-tags" aria-label="Event tags"></div>
+
+        <div class="modal-whatsapp-preview">
+          <p class="whatsapp-preview-label">Prefilled WhatsApp Enquiry Message Preview:</p>
+          <p class="whatsapp-preview-text" id="modal-whatsapp-preview"></p>
+        </div>
+
+        <div class="modal-actions">
+          <button
+            type="button"
+            class="btn btn-outline-accent modal-save-btn"
+            id="modal-save-btn"
+            aria-pressed="false"
+          >
+            <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span id="modal-save-label">Save Event</span>
+          </button>
+
+          <a
+            href="https://wa.me/2348129625368"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp modal-whatsapp-btn"
+            id="modal-whatsapp-link"
+          >
+            <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            Enquire on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Saved Events Drawer Modal -->
+  <div
+    class="drawer-backdrop"
+    id="saved-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="saved-drawer-title"
+    hidden
+  >
+    <div class="saved-drawer-panel" role="document">
+      <div class="saved-drawer-header">
+        <div>
+          <p class="section-kicker">PERSONAL RADAR</p>
+          <h2 class="saved-drawer-title" id="saved-drawer-title">Saved Events</h2>
+        </div>
+        <button
+          type="button"
+          class="modal-close-btn drawer-close-btn"
+          id="close-saved-btn"
+          aria-label="Close saved events panel"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <p class="saved-drawer-note">
+        Stored locally in your browser via <code>localStorage</code> so your shortlist persists across refreshes.
+      </p>
+
+      <div class="saved-drawer-list" id="saved-drawer-list">
+        <!-- Saved events rendered dynamically -->
+      </div>
+
+      <div class="saved-drawer-empty" id="saved-drawer-empty" hidden>
+        <p>You have not saved any sample events yet.</p>
+        <p class="saved-empty-hint">Tap the heart icon on any event card to bookmark it here.</p>
+      </div>
+
+      <div class="saved-drawer-footer">
+        <button type="button" class="btn btn-ghost btn-sm" id="clear-all-saved-btn" hidden>
+          Clear All Saved
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
